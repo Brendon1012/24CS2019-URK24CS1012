@@ -1,5 +1,3 @@
-
-
 Course Code: 24CS2019
 
 Experiment Number: 1
@@ -41,4 +39,8 @@ OPERATIONS:
 RESULT:
 
 Git operations were successfully performed
+
+
+
+A new update was added using Git branching
 
